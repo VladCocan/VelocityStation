@@ -1,0 +1,13 @@
+.env
+backend/.env
+frontend/.env
+.DS_Store
+
+backend/.pytest_cache/
+backend/.ruff_cache/
+backend/__pycache__/
+backend/**/*.pyc
+
+frontend/.next/
+frontend/.eslintcache
+frontend/node_modules/

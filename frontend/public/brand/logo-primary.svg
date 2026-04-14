@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="100" viewBox="0 0 400 100">
+  <rect width="400" height="100" fill="#042C53"/>
+  <!-- Hexagon -->
+  <polygon points="50,18 74,5 98,18 98,44 74,57 50,44" fill="none" stroke="#378ADD" stroke-width="1.5"/>
+  <!-- V -->
+  <polyline points="58,24 74,50 90,24" fill="none" stroke="#85B7EB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Speed lines -->
+  <line x1="104" y1="27" x2="118" y2="27" stroke="#378ADD" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="104" y1="31" x2="120" y2="31" stroke="#378ADD" stroke-width="1"/>
+  <line x1="104" y1="35" x2="116" y2="35" stroke="#378ADD" stroke-width="0.8"/>
+  <!-- Wordmark -->
+  <text x="132" y="45" font-family="Arial,sans-serif" font-size="28" font-weight="500" fill="#E6F1FB" letter-spacing="1">Velocity</text>
+  <text x="132" y="68" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#85B7EB" letter-spacing="4">STATION</text>
+</svg>
